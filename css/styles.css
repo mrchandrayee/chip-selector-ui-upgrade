@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:28px 14px 34px;background:#f4f5fa;color:#20212a;font-family:Inter,Arial,sans-serif}
+.page{width:min(100%,590px);margin:0 auto}
+.hero{text-align:center;margin:0 auto 23px}
+.hero h1{margin:0;color:#2876f3;font-size:clamp(20px,4.5vw,32px);line-height:1.08;font-weight:950;letter-spacing:-.65px}
+.hero p{margin:3px 0 0;font-size:clamp(12px,2.2vw,16px);font-weight:700;color:#20212a}
+.selector-card{width:min(100%,510px);margin:0 auto 17px;background:#fff;border-radius:16px;box-shadow:0 8px 20px rgba(31,41,67,.08);padding:15px 16px 17px}
+.selector-card h2{margin:0 0 12px;text-align:center;font-size:clamp(11px,2vw,14px);font-weight:700;color:#24252b}
+.basic-chips{display:flex;justify-content:center;align-items:center;gap:7px;flex-wrap:wrap}
+.basic-chip{height:29px;padding:0 11px;border:1px solid #e9e9ed;border-radius:8px;background:#fff;color:#454650;font:500 9px Inter,Arial,sans-serif;cursor:pointer;box-shadow:0 2px 5px rgba(0,0,0,.025);transition:background .25s,color .25s,border-color .25s,transform .2s}
+.basic-chip:hover{border-color:#c5c9d8;transform:translateY(-1px)}
+.basic-chip.active{background:#dfe2eb;border-color:#dfe2eb;color:#26334c;font-weight:700}
+.basic-chip:focus-visible,.premium-chips button:focus-visible{outline:3px solid #9cb7ff;outline-offset:3px}
+.premium-card{padding:15px 16px 17px;margin-bottom:0}
+.premium-chips{display:grid;grid-template-columns:repeat(2,max-content);justify-content:center;gap:8px 10px}
+.premium-chips button{position:relative;font:600 14px/1 Inter,Arial,sans-serif;display:flex;align-items:center;gap:8px;color:#303030;height:40px;padding:0 12px;background:#fff;border-radius:12px;border:1px solid #e8e8e8;cursor:pointer;transition:.28s ease;box-shadow:0 2px 4px rgba(0,0,0,.03),0 8px 24px rgba(0,0,0,.05)}
+.premium-chips button:hover{transform:translateY(-1px);box-shadow:0 4px 8px rgba(0,0,0,.06),0 10px 25px rgba(0,0,0,.07)}
+.premium-chips .chip-icon{display:inline-grid;place-items:center;width:14px;height:14px;color:#40424a;font-size:12px;font-weight:900}
+.premium-chips .chip-check{margin-left:2px;width:13px;height:13px;border-radius:50%;display:grid;place-items:center;background:#e9e9ed;color:#8b8d98;font-size:8px;opacity:.85;transition:background .25s,color .25s,transform .25s}
+.premium-chips .active{background:linear-gradient(135deg,#34495e,#1f2937);color:#fff;border-color:#26394e;box-shadow:0 4px 12px rgba(31,41,55,.18)}
+.premium-chips .active .chip-icon{color:#fff}
+.premium-chips .active .chip-check{background:#fff;color:#27394e;opacity:1;transform:scale(1.04)}
+.follow{text-align:center;margin:18px 0 8px;color:#2876f3;font-size:clamp(12px,2.3vw,16px);font-weight:900}
+.code-preview{width:min(100%,510px);margin:0 auto;display:grid;grid-template-columns:1fr 1.25fr;gap:4px}
+.code-window{min-width:0;background:#1d1d1f;color:#d5d5d5;overflow:hidden}
+.window-bar{height:18px;background:#262626;display:flex;align-items:center;gap:5px;padding:0 7px}
+.window-bar i{width:7px;height:7px;border-radius:50%;background:#ff6058}
+.window-bar i:nth-child(2){background:#ffbd2e}
+.window-bar i:nth-child(3){background:#28c840}
+.code-window pre{margin:0;padding:7px 8px 9px;white-space:pre-wrap;overflow-wrap:anywhere}
+.code-window code{font:clamp(5.5px,.95vw,8px)/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;color:#d3d5dc}
+.js-window{grid-column:1/-1}
+.js-window code{font-size:clamp(7px,1.1vw,9px)}
+@media(min-width:650px){body{padding-top:34px}.selector-card{padding:17px 18px 19px;margin-bottom:19px}.selector-card h2{margin-bottom:14px}.basic-chip{height:32px;font-size:10px;padding:0 13px}.premium-chips button{height:42px}.code-preview{margin-top:0}}
+@media(max-width:380px){body{padding:21px 10px 28px}.selector-card{padding:13px 10px 15px}.basic-chips{gap:6px}.basic-chip{padding:0 9px}.premium-chips{gap:7px}.premium-chips button{height:37px;padding:0 9px;font-size:12px}.code-preview{grid-template-columns:1fr 1.1fr}.code-window code{font-size:5px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}

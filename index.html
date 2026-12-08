@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chip Selector UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>CHIP SELECTOR UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="selector-card basic-card" aria-labelledby="basic-title">
+    <h2 id="basic-title">Basic Chips Selector</h2>
+    <div class="basic-chips" aria-label="Basic technology selection">
+      <button class="basic-chip" type="button" aria-pressed="false">HTML</button>
+      <button class="basic-chip" type="button" aria-pressed="false">CSS</button>
+      <button class="basic-chip" type="button" aria-pressed="false">JavaScript</button>
+      <button class="basic-chip" type="button" aria-pressed="false">React</button>
+      <button class="basic-chip" type="button" aria-pressed="false">Vue</button>
+    </div>
+  </section>
+
+  <section class="selector-card premium-card" aria-labelledby="premium-title">
+    <h2 id="premium-title">Premium Chips Selector</h2>
+    <div class="premium-chips" aria-label="Premium technology selection">
+      <button class="html" type="button" aria-pressed="false">
+        <span class="chip-icon" aria-hidden="true">▣</span><span>HTML</span><span class="chip-check" aria-hidden="true">✓</span>
+      </button>
+      <button class="css" type="button" aria-pressed="false">
+        <span class="chip-icon" aria-hidden="true">▣</span><span>CSS</span><span class="chip-check" aria-hidden="true">✓</span>
+      </button>
+      <button class="js" type="button" aria-pressed="false">
+        <span class="chip-icon" aria-hidden="true">▣</span><span>JavaScript</span><span class="chip-check" aria-hidden="true">✓</span>
+      </button>
+      <button class="react" type="button" aria-pressed="false">
+        <span class="chip-icon" aria-hidden="true">⚛</span><span>React</span><span class="chip-check" aria-hidden="true">✓</span>
+      </button>
+    </div>
+  </section>
+
+  <p class="follow">Follow For More UI Inspiration</p>
+
+  <section class="code-preview" aria-label="Visible code snippets from video">
+    <div class="code-window">
+      <div class="window-bar"><i></i><i></i><i></i></div>
+      <pre><code>&lt;div class="premium-chips"&gt;
+  &lt;button class="html"&gt;
+    &lt;i class="fa-brands fa-html5"&gt;&lt;/i&gt;HTML
+    &lt;span&gt;&lt;i class="fa-solid fa-circle"&gt;&lt;/i&gt;&lt;/span&gt;
+  &lt;/button&gt;
+  &lt;button class="css"&gt;
+    &lt;i class="fa-brands fa-css3-alt"&gt;&lt;/i&gt;CSS
+    &lt;span&gt;&lt;i class="fa-solid fa-circle"&gt;&lt;/i&gt;&lt;/span&gt;
+  &lt;/button&gt;
+  &lt;button class="js"&gt;
+    &lt;i class="fa-brands fa-js"&gt;&lt;/i&gt;JavaScript
+    &lt;span&gt;&lt;i class="fa-solid fa-circle"&gt;&lt;/i&gt;&lt;/span&gt;
+  &lt;/button&gt;
+  &lt;button class="react"&gt;
+    &lt;i class="fa-brands fa-react"&gt;&lt;/i&gt;React
+    &lt;span&gt;&lt;i class="fa-solid fa-circle"&gt;&lt;/i&gt;&lt;/span&gt;
+  &lt;/button&gt;
+&lt;/div&gt;</code></pre>
+    </div>
+    <div class="code-window">
+      <div class="window-bar"><i></i><i></i><i></i></div>
+      <pre><code>.premium-chips button {
+  position: relative;
+  font: 600 14px / 1 "Inter", sans-serif;
+  display: flex; align-items: center;
+  gap: 8px; color: #303030;
+  height: 40px; padding: 0 12px;
+  background: #fff; border-radius: 12px;
+  border: 1px solid #e8e8e8;
+  cursor: pointer; transition: .28s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, .03),
+    0 8px 24px rgba(0, 0, 0, .05);
+}
+
+.premium-chips .active {
+  background: linear-gradient(135deg,
+    #34495e, #1f2937);
+}</code></pre>
+    </div>
+    <div class="code-window js-window">
+      <div class="window-bar"><i></i><i></i><i></i></div>
+      <pre><code>chips.forEach(chip =&gt; {
+  chip.onclick = () =&gt;
+    chip.classList.toggle('active');
+});</code></pre>
+    </div>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
